@@ -46,3 +46,17 @@ på dom alla. Däremot kommer man enbart kunna rösta på varje bidrag en (1) g�
 
 Tanken är att lite friendly competition ska bana vägen för att utveckla sina kunskaper inom fotografi på ett 
 intressant och spännande sätt.
+
+### Teknik
+De tekniker jag har valt att använda mig av i detta projekt är valda för att jag antingen vill fördjupa mig 
+i hur de fungerar, lära mig från grunden eller helt enkelt för att de gör livet som utvecklare enklare.
+
+Tekniker jag har tänkt använda mig av är listade nedan
+- AngularJS
+- NodeJS
+- SASS
+- CSS ramverk (ej fastställt vilket)
+- Firebase
+
+Jag kommer även använda mig av någon form av fotokomprimering för att minska filstorleken på bilderna som 
+laddas upp.
