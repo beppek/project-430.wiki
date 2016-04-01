@@ -29,15 +29,14 @@ tävlingsmomentet.
 Andra alternativ är flertalet sidor som har exempelvis en 52 veckors utmaning. De erbjuder dock ingen 
 återkoppling alls utan ser det mer som att det är fotografens eget ansvar.
 
-### Unique Selling Points
+### Baskrav
 Vad som gör mig unik är att jag inte bara ska ge användarna en ny utmaning för varje vecka utan även låter 
-användarna själva ge varandra återkoppling i form av röstninge på uppladdade bilder och eventuellt kommentarer 
-(beslut om det ska fattas under den andra projekt veckan). 
+användarna själva ge varandra återkoppling i form av röstning på uppladdade bilder och tips i form av 
+kommentarer. 
 En användare med många vunna titlar kommer givetvis få högre respekt av andra användare.
 
-Röstningarna kommer vara öppna i 7 dagar efter utmaningsveckans slut. Dvs om man har en naturutmaning vecka 
-1 som slutar på söndagen öppnar röstningen på måndag vecka 2 och man har till söndag vecka 2 innan 
-röstningen stängs ner och vinnaren koras och prisas med en utmärkelse på sin profil.
+Utmaningen öppnar kl 00:00 på måndag morgon (Central European Time) och stänger 23:59 på söndagen samma 
+vecka. Vinnaren koras automatiskt baserat på antal röster och prisas med en utmärkelse på sin profil.
 
 Man kommer ej behöva inneha ett konto för att rösta, användarna kan därför enkelt dela sina bilder på 
 sociala media och få röster av vem som helst med webbläsare och internetuppkoppling. Det kommer inte heller 
