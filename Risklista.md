@@ -7,8 +7,8 @@ Jag satsar på drag and drop funktionalitet för att ladda upp bilder men behöv
 altarnativet att bläddra efter filen på hårddisken. Risken här ligger mest i min egen oerfarenhet att skapa 
 det här systemet från scratch.
 
-- **Sannolikhet: ** 3
-- **Konseknvens: ** 5
-- **Prio: ** 15 - **Hög**
+- **Sannolikhet:** 3
+- **Konseknvens:** 5
+- **Prio:** 15 - **Hög**
 
 **Bevakningsstrategi**
