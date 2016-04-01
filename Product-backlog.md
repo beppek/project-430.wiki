@@ -1,5 +1,5 @@
 |   ID  |       Namn        |       Typ      |     Status   |       Beskrivning          |   Prio    |
-|   --- |       ---         |       ---      |    :---:     |           ---              |   ---     |
+| :---: |      :---:        |      :---:     |    :---:     |          :---:             |  :---:    |
 |   1   |   Veckoutmaning   |   Funktionellt |      -       | Ny utmaning varje vecka    |    Hög    |
 |   2   |   Röstning        |   Funktionellt |      -       | Rösta på varje bidrag i +1 variant, ingen inlogg krävs | Hög |
 |   3   |   Kommentar       |   Funktionellt |      -       | Kommentera bidrag          |    Medel   |
