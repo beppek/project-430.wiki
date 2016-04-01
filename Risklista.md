@@ -11,4 +11,5 @@ det här systemet från scratch.
 - **Konseknvens:** 5
 - **Prio:** 15 - **Hög**
 
-**Bevakningsstrategi**
+<!--**Bevakningsstrategi**-->
+##### Bevakningsstrategi
