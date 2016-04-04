@@ -9,21 +9,23 @@ uppdatera det under arbetets gång.
 |------|---------|--------|-------------|-------------|
 | 0-Vision | Visionen skall färdigställas | Klar | 120 | 30 |
 | 0-Product Backlog | Product backlog skall påbörjas | Ej Klar | 180 | 150 |
-| 0-Tech | Undersök teknikerna definierade i visionen | Ej Klar | 240 | 30 |
+| 0-Tech | Undersök teknikerna definierade i visionen | Ej Klar | 240 | 180 |
 | 0-Risks | Börja utforma risklista | Ej Klar | 120 | 180 |
 | ... | ... | ... | ... | ... |
-| | | Summa | 660 | 390 |
-| | | Tid Sedan Föregående Iteration | | 390 |
-| | | Tid Totalt | | 390 |
+| | | Summa | 660 | 540 |
+| | | Tid Sedan Föregående Iteration | | 0 |
+| | | Tid Totalt | | 540 |
 
 ### Mål
 | Krav | Uppgift | Status | Skattad Tid (minuter) | Verklig Tid (minuter) |
 |------|---------|--------|-------------|-------------|
-| 1-Mockup | Mockup skall färdigställas | Ej Klar | 180 | - |
+| 1-Vagrant | Vagrant maskin för utvecklingsmiljön | Ej Klar | 180 | - |
 | 1-Product Backlog | Product backlog skall jobbas vidare med | Ej Klar | 180 | - |
-| 1-Startsida | Skapa startsida för applikationen | Ej Klar | 240 | - |
+| 1-Mockup | Designa mockup | Ej Klar | 180 | - |
+| 1-Server | Skapa servern i Node med Express | Ej Klar | 180 | - |
+| 1-Angular | Läs om vad som behövs för set-up | Ej Klar | 120 | - |
 | 1-Risks | Jobbar vidare med risklista | Ej Klar | 120 | - |
 | ... | ... | ... | ... | ... |
-| | | Summa | 720 | |
-| | | Tid Sedan Föregående Iteration | | |
-| | | Tid Totalt | | |
+| | | Summa | 960 | |
+| | | Tid Sedan Föregående Iteration | | 540 |
+| | | Tid Totalt | 1500 | |
