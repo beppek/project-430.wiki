@@ -54,6 +54,10 @@ Det finns även något som kan göras för att minska sannolikheten att vi ens b
 och det är att sätta en gräns på storleken på filuppladdningar samt att komprimera/minifiera de bildfiler som 
 laddas upp. Här måste det dock avvägas mot kvaliteten på bilderna som ej får bli lidande.
 
+Jag har även funderat på att endast lagra filerna under en bestämd tid. Tanken med den här appen är inte att 
+skapa en bildbank utan endast att ge möjlighet för fotografer att utvecklas. Om en uppladdad bild endast sparas i 
+30 dagar (så länge den inte vinner sin veckas utmaning) så kan man avsevärt minska lagringsutrymmet som krävs.
+
 ### 3. Personliga övergrepp i kommentarerna
 En stor risk när man tillåter användare att kommentera fritt utan att varje kommentar skall godkännas är att 
 kommentarerna missbrukas till bland annat personliga övergrepp, påhopp eller rasistiska och sexistiska uttal.

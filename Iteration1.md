@@ -19,7 +19,7 @@ uppdatera det under arbetets gång.
 ### Mål
 | Krav | Uppgift | Status | Skattad Tid (minuter) | Verklig Tid (minuter) |
 |------|---------|--------|-------------|-------------|
-| 1-Vagrant | Vagrant maskin för utvecklingsmiljön | Ej Klar | 180 | - |
+| 1-Vagrant | Vagrant maskin för utvecklingsmiljön innehållande Node och MongoDB | Ej Klar | 180 | - |
 | 1-Product Backlog | Product backlog skall jobbas vidare med | Ej Klar | 180 | - |
 | 1-Mockup | Designa mockup | Ej Klar | 180 | - |
 | 1-Server | Skapa servern i Node med Express | Ej Klar | 180 | - |
