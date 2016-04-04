@@ -1,1 +1,6 @@
 ![landing page mockup](img/landingpage.png)
+![Image page mockup](img/imagepage.png)
+![Dashboard Upload mockup](img/dashboardUL.png)
+![Dashboard Edit Profile Mockup](img/dashEditProfile.png)
+![Dashboard Photo Tagging mockup](img/dashPhotoTagging.png)
+![Photo feed mockup](img/photofeed.png)
