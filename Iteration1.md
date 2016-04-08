@@ -8,9 +8,9 @@ uppdatera det under arbetets gång.
 | Krav | Uppgift | Status | Skattad Tid (minuter) | Verklig Tid (minuter) |
 |------|---------|--------|-------------|-------------|
 | 0-Vision | Visionen skall färdigställas | Klar | 120 | 30 |
-| 0-Product Backlog | Product backlog skall påbörjas | Ej Klar | 180 | 150 |
-| 0-Tech | Undersök teknikerna definierade i visionen | Ej Klar | 240 | 180 |
-| 0-Risks | Börja utforma risklista | Ej Klar | 120 | 180 |
+| 0-Product Backlog | Product backlog skall påbörjas | Påbörjad | 180 | 150 |
+| 0-Tech | Undersök teknikerna definierade i visionen | Påbörjad | 240 | 180 |
+| 0-Risks | Börja utforma risklista | Påbörjad | 120 | 180 |
 | ... | ... | ... | ... | ... |
 | | | Summa | 660 | 540 |
 | | | Tid Sedan Föregående Iteration | | 0 |
@@ -19,13 +19,14 @@ uppdatera det under arbetets gång.
 ### Mål
 | Krav | Uppgift | Status | Skattad Tid (minuter) | Verklig Tid (minuter) |
 |------|---------|--------|-------------|-------------|
-| 1-Vagrant | Vagrant maskin för utvecklingsmiljön innehållande Node och MongoDB | Ej Klar | 180 | - |
-| 1-Product Backlog | Product backlog skall jobbas vidare med | Ej Klar | 180 | - |
-| 1-Mockup | Designa mockup | Ej Klar | 180 | - |
-| 1-Server | Skapa servern i Node med Express | Ej Klar | 180 | - |
-| 1-Angular | Läs om vad som behövs för set-up | Ej Klar | 120 | - |
-| 1-Risks | Jobbar vidare med risklista | Ej Klar | 120 | - |
+| 1-Vagrant | Vagrant maskin för utvecklingsmiljön innehållande Node, MongoDB och Redis | Påbörjad | 180 | 120 |
+| 1-Product Backlog | Product backlog skall jobbas vidare med | Påbörjad | 180 | - |
+| 1-Mockup | Designa mockup | Påbörjad | 180 | 120 |
+| 1-Server | Skapa servern i Node med Express | Ej Påbörjad | 120 | - |
+| 1-Angular | Läs om vad som behövs för set-up | Ej Påbörjad | 120 | - |
+| 1-Home | Skapa landing page | Ej Påbörjad | 120 | - |
+| 1-Risks | Jobbar vidare med risklista | Påbörjad | 120 | - |
 | ... | ... | ... | ... | ... |
-| | | Summa | 960 | |
+| | | Summa | 1020 | |
 | | | Tid Sedan Föregående Iteration | | 540 |
-| | | Tid Totalt | 1500 | |
+| | | Tid Totalt | 1560 | |
