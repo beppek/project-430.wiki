@@ -20,9 +20,9 @@ uppdatera det under arbetets gång.
 | Krav | Uppgift | Status | Skattad Tid (minuter) | Verklig Tid (minuter) |
 |------|---------|--------|-------------|-------------|
 | 1-Vagrant | Vagrant maskin för utvecklingsmiljön innehållande Node, MongoDB och Redis | Påbörjad | 180 | 120 |
+| 1-Server | Skapa servern i Node med Express | Ej Påbörjad | 120 | - |
 | 1-Product Backlog | Product backlog skall jobbas vidare med | Påbörjad | 180 | - |
 | 1-Mockup | Designa mockup | Påbörjad | 180 | 120 |
-| 1-Server | Skapa servern i Node med Express | Ej Påbörjad | 120 | - |
 | 1-Angular | Läs om vad som behövs för set-up | Ej Påbörjad | 120 | - |
 | 1-Home | Skapa landing page | Ej Påbörjad | 120 | - |
 | 1-Risks | Jobbar vidare med risklista | Påbörjad | 120 | - |
