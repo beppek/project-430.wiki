@@ -27,32 +27,32 @@ lyckades jag inte få tag i internetuppkoppling i tid (det tog mig 2 dagar att f
 
 Jag är fortfarande osäker på vilket jag ska satsa på, jag är mer sugen på Angular2 men känner att det finns risk att jag inte 
 hinner klart i tid pga att det är så mycket nytt jag måste lära mig och dokumentationen är relativt sparsam i jämförelse med 
-React. Jag är inte så intresserad av att sätta mig in i Angular1 först, det känns som om det är en del jag kommer behöva lära 
-om i vilket fall som helst.
+React.
 
 ### Tidsrapportering
 | Krav | Uppgift | Status | Skattad Tid (minuter) | Verklig Tid (minuter) |
 |------|---------|--------|-------------|-------------|
-| 0-Vision | Visionen skall färdigställas | Klar | 120 | 30 |
-| 0-Product Backlog | Product backlog skall påbörjas | Påbörjad | 180 | 150 |
-| 0-Tech | Undersök teknikerna definierade i visionen | Påbörjad | 240 | 180 |
-| 0-Risks | Börja utforma risklista | Påbörjad | 120 | 180 |
+| 1-Vagrant | Vagrant maskin för utvecklingsmiljön innehållande Node, MongoDB och Redis | Påbörjad | 180 | 120 |
+| 1-Server | Skapa servern i Node med Express | Klar | 120 | 60 |
+| 1-Product Backlog | Product backlog skall jobbas vidare med | Påbörjad | 180 | 0 |
+| 1-Mockup | Designa mockup | Påbörjad | 180 | 120 |
+| 1-Angular | Läs om vad som behövs för set-up | Påbörjad | 120 | 540 |
+| 1-Home | Skapa landing page | Ej Påbörjad | 120 | 0 |
+| 1-Risks | Jobbar vidare med risklista | Påbörjad | 120 | 0 |
 | ... | ... | ... | ... | ... |
-| | | Summa | 660 | 540 |
-| | | Tid Sedan Föregående Iteration | | 0 |
-| | | Tid Totalt | | 540 |
+| | | Summa | 1020 | 840 |
+| | | Tid Sedan Föregående Iteration | | 540 |
+| | | Tid Totalt | 1560 | 1380 |
 
 ### Mål
 | Krav | Uppgift | Status | Skattad Tid (minuter) | Verklig Tid (minuter) |
 |------|---------|--------|-------------|-------------|
-| 1-Vagrant | Vagrant maskin för utvecklingsmiljön innehållande Node, MongoDB och Redis | Påbörjad | 180 | 120 |
-| 1-Server | Skapa servern i Node med Express | Ej Påbörjad | 120 | - |
+| 2-Angular/React | Bestäm dig! | Påbörjad | 120 | - |
 | 1-Product Backlog | Product backlog skall jobbas vidare med | Påbörjad | 180 | - |
-| 1-Mockup | Designa mockup | Påbörjad | 180 | 120 |
-| 1-Angular | Läs om vad som behövs för set-up | Ej Påbörjad | 120 | - |
 | 1-Home | Skapa landing page | Ej Påbörjad | 120 | - |
 | 1-Risks | Jobbar vidare med risklista | Påbörjad | 120 | - |
+| 2-SASS | Fixa SASS för bättre style sheets | Ej Påbörjad | 120 | - |
 | ... | ... | ... | ... | ... |
-| | | Summa | 1020 | |
-| | | Tid Sedan Föregående Iteration | | 540 |
-| | | Tid Totalt | 1560 | |
+| | | Summa | 660 | |
+| | | Tid Sedan Föregående Iteration | | 1380 |
+| | | Tid Totalt | 2040 | |
