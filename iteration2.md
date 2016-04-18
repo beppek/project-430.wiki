@@ -47,12 +47,13 @@ React.
 ### Mål
 | Krav | Uppgift | Status | Skattad Tid (minuter) | Verklig Tid (minuter) |
 |------|---------|--------|-------------|-------------|
-| 2-Angular/React | Bestäm dig! | Påbörjad | 120 | - |
+| 2-Angular/React | Bestäm dig! | Påbörjad | 120 | 1080 |
 | 1-Product Backlog | Product backlog skall jobbas vidare med | Påbörjad | 180 | - |
 | 1-Home | Skapa landing page | Ej Påbörjad | 120 | - |
 | 1-Risks | Jobbar vidare med risklista | Påbörjad | 120 | - |
+| 2-Stylesheet | Välj CSS framework | Klar | 30 | 180 |
 | 2-SASS | Fixa SASS för bättre style sheets | Ej Påbörjad | 120 | - |
 | ... | ... | ... | ... | ... |
-| | | Summa | 660 | |
+| | | Summa | 690 | 1260 |
 | | | Tid Sedan Föregående Iteration | | 1380 |
-| | | Tid Totalt | 2040 | |
+| | | Tid Totalt | 2070 | 2640 |
