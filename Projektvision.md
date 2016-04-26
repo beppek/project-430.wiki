@@ -6,7 +6,7 @@ sidor online. Problemet med dessa sidor är att de endast kastar på dig en utma
 återkoppling.
 
 ### Målgrupp
-Målgruppen är fotografer av alla skicklighetsgrader och med alla olika sorters utrustninge,
+Målgruppen är fotografer av alla skicklighetsgrader och med alla olika sorters utrustning,
 i första hand riktar vi oss mot nybörjare eftersom de har mest behållning av projektet.
 Skulle det visa sig vara populärt bland mer etablerade fotografer får vi implementera en proffskategori
 parallellt med en amatörkategori. Man kan göra en enkel indelning där fotografer som vunnit ett visst antal 
@@ -38,6 +38,11 @@ En användare med många vunna titlar kommer givetvis få högre respekt av andr
 Utmaningen öppnar kl 00:00 på måndag morgon (Central European Time) och stänger 23:59 på söndagen samma 
 vecka. Vinnaren koras automatiskt baserat på antal röster och prisas med en utmärkelse på sin profil.
 
+_Uppdatering:_ Jag har efter noga övervägande valt att frångå kravet på tidsbegränsade tävlingar där vinnare utses och istället valt att hålla alla tävlingar öppna för bidrag och presentera de mest 
+populära bidragen på en "leaderboard" där de ska rankas med antalet röster visade bredvid. Detta medför att man kan hoppa in i alla utmaningar när som helst och man får så en mer öppen och 
+användarvänlig upplevelse. Pga den nya öppna tävlingsmodellen kommer vinnare ej längre att koras vilket då medför en mer platt hierarki bland medlemmarna vilket jag känner stämmer bättre överens med 
+värderingarna jag vill följa.
+
 Man kommer ej behöva inneha ett konto för att rösta, användarna kan därför enkelt dela sina bilder på 
 sociala media och få röster av vem som helst med webbläsare och internetuppkoppling. Det kommer inte heller 
 finnas någon begränsning på hur många bidrag man kan rösta på, om man gillar flera bidrag kan man alltså rösta 
@@ -54,7 +59,7 @@ Tekniker jag har tänkt använda mig av är listade nedan
 - AngularJS
 - NodeJS
 - SASS
-- CSS ramverk (ej fastställt vilket)
+- Foundation
 - Firebase
 
 Jag kommer även använda mig av någon form av fotokomprimering för att minska filstorleken på bilderna som 

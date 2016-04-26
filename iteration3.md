@@ -47,13 +47,15 @@ Vidare ska jag fullt ut bestämma mig om jag ska lägga till slideshows och skri
 ### Mål
 | Krav | Uppgift | Status | Skattad Tid (minuter) | Verklig Tid (minuter) |
 |------|---------|--------|-------------|-------------|
-| 3-Test | Välj test suites för B/E och F/E | Ej Påbörjad | 120 | - | 
-| 3-Test | Läs om valda test suites och implementera första "test" testerna | Ej Påbörjad | 360 | - |
-| 1-Product Backlog | Product backlog skall jobbas vidare med | Påbörjad | 180 | - |
-| 1-Home | Skapa superenkel landing page som bara ska användas under utvecklingens första del | Ej Påbörjad | 120 | - |
-| 1-Risks | Jobbar vidare med risklista | Påbörjad | 120 | - |
-| 2-SASS | Fixa SASS för bättre style sheets | Ej Påbörjad | 120 | - |
+| 3-Test | Välj test suites för B/E och F/E | Klar | 120 | 120 | 
+| 3-Test | Läs om valda test suites och implementera första "test" testerna | Påbörjad | 360 | 450 |
+| 1-Product Backlog | Product backlog skall jobbas vidare med | Påbörjad | 180 | 60 |
+| 3-Pages | Skapa sidorna som behövs | Påbörjad | 120 | 180 |
+| 1-Risks | Jobba vidare med risklista | Påbörjad | 120 | - |
+| 2-SASS | Installera SASS | Klar | 120 | 30 |
+| 3-SASS | Fixa script för SASS - CSS | Klar | 120 | 120 |
+| 3-Meny | Skapa nav meny | Klar | 120 | 240 |
 | ... | ... | ... | ... | ... |
-| | | Summa | 1020 | 1260 |
+| | | Summa | 1260 | 1200 |
 | | | Tid Sedan Föregående Iteration | | 1380 |
-| | | Tid Totalt | 3400 | - |
+| | | Tid Totalt | 3400 | 4600 |
