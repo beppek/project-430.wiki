@@ -20,7 +20,7 @@ request till /challenges utan # så ska man få en redirect till #/challenges os
 mina server routes fungerar som dom skall och användare får fram den sida de förväntar sig även om hashbanget faller 
 bort av någon anledning.
 
-Vidare fixade jag SASS för enklare stylesheets och scripts som skrev om til CSS.
+Vidare fixade jag SASS för enklare stylesheets och scripts som skrev om till CSS med hjälp av Node-SASS.
 
 ### Tidsrapportering
 | Krav | Uppgift | Status | Skattad Tid (minuter) | Verklig Tid (minuter) |
@@ -44,7 +44,6 @@ Vidare fixade jag SASS för enklare stylesheets och scripts som skrev om til CSS
 | 4-Test | AngularJS test - implementera första testet | Ej Påbörjad | 360 | - |
 | 1-Product Backlog | Product backlog skall jobbas vidare med | Påbörjad | 180 | - |
 | 1-Risks | Jobba vidare med risklista | Påbörjad | 120 | - |
-| 3-SASS | Fixa script för SASS - CSS | Klar | 120 | 120 |
 | 4-Register | Implementera funktionalitet för att logga in (Social + egen) | Påbörjad | 420 | - |
 | 4-Login | Login funktionalitet | Ej Påbörjad | 120 | - |
 | ... | ... | ... | ... | ... |
