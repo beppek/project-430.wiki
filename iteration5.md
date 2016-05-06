@@ -20,6 +20,9 @@ lite längre efter rent konstruktionsmässigt än jag hade väntat mig. Av den a
 utan någon allokerad tid tills vidare. Det verkar tyvärr just nu mer troligt att jag kommer behöva göra manuella tester, jag som hade hoppats kunna komma undan med mindre dokumentation och mer kod, 
 även om det är testkod.
 
+_Edit:_ Medan jag satt och skrev ner en förklaring över hur jag tänkte mig att appen skulle fungera kom jag på snilleblixten att jag inte alls behöver skapa några utmaningar alls utan att det vore bättre 
+om jag ger användarna själva den möjligheten. Då blir det just det användarcentrerade community jag är ute efter.
+
 ### Tidsrapportering
 | Krav | Uppgift | Status | Skattad Tid (minuter) | Verklig Tid (minuter) |
 |------|---------|--------|-------------|-------------|
@@ -42,7 +45,7 @@ utan någon allokerad tid tills vidare. Det verkar tyvärr just nu mer troligt a
 | 1-Risks | Jobba vidare med risklista | Påbörjad | 60 | - |
 | 5-Register | Registrera med hjälp av social media | Ej Påbörjad | 240 | - |
 | 5-Login | Login mha social media | Ej Påbörjad | 120 | - |
-| 5-Challenges | Skapa 10 utmaningar | Ej Påbörjad | 240 | - |
+| 5-Challenges | Skapa möjlighet att skapa utmaningar | Ej Påbörjad | 240 | - |
 | 5-Images | Kunna ladda upp bilder och koppla till rätt utmaning | Ej Påbörjad | 480 | - |
 | 5-Documentation | Iterationsplanering | Ej Påbörjad | 60 | - |
 | ... | ... | ... | ... | ... |
