@@ -10,6 +10,7 @@
 - [Iteration 3](https://github.com/1dv430/bk222bh-project/wiki/iteration3)
 - [Iteration 4](https://github.com/1dv430/bk222bh-project/wiki/iteration4)
 - [Iteration 5](https://github.com/1dv430/bk222bh-project/wiki/iteration5)
+- [Iteration 6](https://github.com/1dv430/bk222bh-project/wiki/iteration6)
 
 ### Testning
 
