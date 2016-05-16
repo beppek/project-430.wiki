@@ -15,3 +15,4 @@
 |   13  |   SlideShow       |   Extra Funktionalitet | - | Möjligheten att skapa bildspel som kan delas. Man ska här kunna spela upp automatiskt eller bläddra manuellt. Bildspel ska kunna taggas med relevant info | Låg |
 |   14  |   Admin user      |   Admin        |      -       |   Skapa en adminanvändare som ger mig superuser rättigheter så jag kan hålla ordning | Medel |
 |   15  |   Realtime updates|   Funktionellt |      -       |   Skapa realtidsflöde över nya utmaningar och nya uppladdade bilder | Medel |
+|   16  | Image compression |   Backend      |      -       |   Komprimera bilderna som laddas upp innan de sparas | Medel |
