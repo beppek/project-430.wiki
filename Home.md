@@ -17,3 +17,6 @@
 ### Testning
 
 - [Test Specifikation](https://github.com/1dv430/bk222bh-project/wiki/testspec)
+
+### Live Länk
+Sidan ligger live på [www.shuttersnappy.com](https://shuttersnappy.com)

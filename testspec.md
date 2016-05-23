@@ -37,3 +37,6 @@ Något som kan tänkas på är dock att lägga in en progress bar som visas meda
 | Page | Regular 2G | Good 2G | Regular 3G | Good 3G | Regular 4G | DSL | WiFi | Note |
 |------|------------|---------|------------|---------|------------|-----|------|------|
 | Index|    32s     |   17s   |     11s    |    6s   |      3s    |  5s |  <1s | Inga bilder|
+
+## Test Cases
+Mina test cases kan ni hitta [här](https://github.com/1dv430/bk222bh-project/wiki/testcases).
