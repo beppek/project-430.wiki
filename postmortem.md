@@ -10,6 +10,9 @@ Appen är skapad som en fullstack JS app med NodeJS och ExpressJS för servern o
 I rapporten diskuteras fördelar och nackdelar med AngularJS och att skapa en fullstack JS applikation för webben.
 
 ## Inledning och Bakgrund
+
+![ShutterSnappy logo image](img/logo-min.png)
+
 ### Syfte
 Syftet med projektet är att fylla ett hål i foto-communityt online. Det finns många sidor som listar utmaningar man kan ge sig själv varje vecka men ingen som även ger återkoppling.
 Därför siktar ShutterSnappy på att fylla ut det hålet och skapa ett bra community för fotografer att utvecklas och dela med sig av sina bilder och kunskap för att tillsammans lära av varandra.
@@ -75,6 +78,17 @@ Utvecklingsserver för att köra lika konfiguraion oavsett operativssystem.
 
 **[Oracle VM VirtualBox](www.virtualbox.org)**
 Ett virtualiserings verktyg
+
+### Bilder
+![landing page screenshot](img/langing.jpg)
+![signin view screenshot](img/signin-view.jpg)
+![signup view screenshot](img/signup-view.jpg)
+![challenges view screenshot](img/challenges-menu.jpg)
+![save challenge view screenshot](img/save-challenge.jpg)
+![upload view screenshot](img/upload.jpg)
+![image view screenshot](img/image-view.jpg)
+![update image view screenshot](img/update-img.jpg)
+![leaderboard view screenshot](img/leaderboard.jpg)
 
 ## Positiva Erfarenheter
 En väldigt positiv erfarenhet var att lägga till diverse scripts in package.json som hanterar tasks vilket sparar både tid och onödig frustration i form av till exempel att man glömmer 
