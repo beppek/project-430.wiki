@@ -32,3 +32,6 @@ Du hittar en demo video av appen [här](https://youtu.be/GWccQdtQEQ8).
 ### QA
 
 - [Quality Assurance](https://github.com/1dv430/bk222bh-project/wiki/qualityassurance)
+
+### Slutgiltig Tidsrapport
+- [Iteration 9](https://github.com/1dv430/bk222bh-project/wiki/slutligtidsrapport)
