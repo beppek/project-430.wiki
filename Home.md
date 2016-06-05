@@ -24,3 +24,11 @@ Sidan ligger live på [www.shuttersnappy.com](https://shuttersnappy.com)
 
 ### Post Mortem
 - [Post Mortem](https://github.com/1dv430/bk222bh-project/wiki/postmortem)
+
+### Demo Video
+
+Du hittar en demo video av appen [här](https://youtu.be/GWccQdtQEQ8).
+
+### QA
+
+- [Quality Assurance](https://github.com/1dv430/bk222bh-project/wiki/qualityassurance)
